@@ -111,3 +111,7 @@ link-allow-half-to-float-vertex-to-fragment-varyings.patch
 Runtime-keep-queued-index-releases-ahead-of-views.patch
 Forward-scalar-fragment-colors-from-known-struct-mem.patch
 Runtime-cache-permanent-graphics-pipeline-creation-f.patch
+Runtime-exclude-vivo-MT6991-Mali-G925-MC12-from-r49p.patch
+Runtime-unlock-dynamic-rendering-via-VK_EXT_shader_t.patch
+Runtime-back-transient-memoryless-attachments-with-L.patch
+Runtime-cache-heap_image_requirements-per-TextureDes.patch
